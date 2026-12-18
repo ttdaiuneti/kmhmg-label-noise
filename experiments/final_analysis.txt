@@ -1,0 +1,100 @@
+
+=== acc_3nn, eta=0.0: mean over 12 datasets (fold std averaged)
+  k-MHMG 0.8371±0.038  Wang2023 0.8138±0.045  Shu2020 0.8057±0.039  Yang2022 0.8255±0.040  S-AKNRS 0.8234±0.040  k-MHMG (k=1) 0.8423±0.039
+  Friedman chi2=6.87 p=0.1431; mean ranks k-MHMG 2.42, Wang2023 3.75, Shu2020 3.50, Yang2022 2.50, S-AKNRS 2.83; CD=1.76
+  vs Wang2023 : median +0.0225, mean +0.0233, W/L 10/2, Holm 0.0195  K1 ok
+  vs Shu2020  : median +0.0150, mean +0.0314, W/L 7/5, Holm 0.7002  K1 ok
+  vs Yang2022 : median +0.0053, mean +0.0116, W/L 7/5, Holm 0.7334  K1 ok
+  vs S-AKNRS  : median +0.0183, mean +0.0137, W/L 7/5, Holm 0.7002  K1 ok
+method         k-MHMG  Wang2023  Shu2020  Yang2022  S-AKNRS  k-MHMG (k=1)
+dataset                                                                  
+arrhythmia     0.7103    0.6434   0.5855    0.6179   0.6743        0.7110
+dermatology    0.9790    0.9562   0.8466    0.9370   0.9059        0.9763
+diabetes       0.7265    0.7053   0.7222    0.7378   0.7387        0.7118
+heart-statlog  0.8012    0.7704   0.7679    0.7802   0.7926        0.7951
+ionosphere     0.9022    0.8946   0.8765    0.8937   0.8642        0.8917
+med-wpbc       0.7079    0.6856   0.7287    0.7493   0.7354        0.7201
+musk           0.8279    0.7808   0.7870    0.8208   0.7871        0.8508
+parkinsons     0.8632    0.8735   0.9197    0.9248   0.8923        0.8940
+sonar          0.7643    0.7260   0.7964    0.7755   0.8172        0.7671
+urban          0.8548    0.8400   0.7091    0.7437   0.7881        0.8553
+wdbc           0.9450    0.9573   0.9643    0.9666   0.9502        0.9526
+wine           0.9626    0.9325   0.9643    0.9589   0.9346        0.9814
+
+=== acc_3nn, eta=0.2: mean over 12 datasets (fold std averaged)
+  k-MHMG 0.7419±0.055  Wang2023 0.7054±0.076  Shu2020 0.7280±0.060  Yang2022 0.7335±0.052  S-AKNRS 0.7411±0.055  k-MHMG (k=1) 0.7239±0.063
+  Friedman chi2=9.15 p=0.0573; mean ranks k-MHMG 3.08, Wang2023 4.17, Shu2020 2.50, Yang2022 2.62, S-AKNRS 2.62; CD=1.76
+  vs Wang2023 : median +0.0291, mean +0.0364, W/L 11/1, Holm 0.0273  K1 ok
+  vs Shu2020  : median -0.0111, mean +0.0138, W/L 4/8, Holm 1.0000  K1 FAIL
+  vs Yang2022 : median -0.0110, mean +0.0083, W/L 4/8, Holm 1.0000  K1 FAIL
+  vs S-AKNRS  : median -0.0088, mean +0.0008, W/L 4/8, Holm 1.0000  K1 ok
+method         k-MHMG  Wang2023  Shu2020  Yang2022  S-AKNRS  k-MHMG (k=1)
+dataset                                                                  
+arrhythmia     0.6696    0.5863   0.5267    0.5410   0.5771        0.6268
+dermatology    0.8941    0.8356   0.7909    0.8667   0.8685        0.8594
+diabetes       0.6376    0.6186   0.6502    0.6472   0.6472        0.6290
+heart-statlog  0.7012    0.6420   0.7049    0.7148   0.7358        0.6815
+ionosphere     0.8129    0.7739   0.7853    0.7607   0.7683        0.7967
+med-wpbc       0.6066    0.6271   0.6413    0.6650   0.6533        0.6001
+musk           0.7081    0.6471   0.7220    0.7311   0.7144        0.7200
+parkinsons     0.7573    0.7521   0.8444    0.8188   0.8017        0.7197
+sonar          0.6813    0.5882   0.7533    0.7260   0.7163        0.6701
+urban          0.7600    0.7407   0.6104    0.6370   0.7062        0.7309
+wdbc           0.8295    0.8261   0.8530    0.8419   0.8525        0.8384
+wine           0.8440    0.8277   0.8536    0.8521   0.8520        0.8143
+
+=== acc_svm_rbf, eta=0.0: mean over 12 datasets (fold std averaged)
+  k-MHMG 0.8418±0.035  Wang2023 0.8251±0.038  Shu2020 0.8296±0.036  Yang2022 0.8397±0.032  S-AKNRS 0.8379±0.037  k-MHMG (k=1) 0.8458±0.035
+  Friedman chi2=8.80 p=0.0663; mean ranks k-MHMG 2.33, Wang2023 4.00, Shu2020 3.33, Yang2022 2.50, S-AKNRS 2.83; CD=1.76
+  vs Wang2023 : median +0.0186, mean +0.0167, W/L 9/3, Holm 0.2090
+  vs Shu2020  : median +0.0137, mean +0.0122, W/L 8/4, Holm 0.9038
+  vs Yang2022 : median +0.0080, mean +0.0021, W/L 8/4, Holm 1.0000
+  vs S-AKNRS  : median +0.0039, mean +0.0039, W/L 7/5, Holm 1.0000
+
+=== acc_svm_rbf, eta=0.2: mean over 12 datasets (fold std averaged)
+  k-MHMG 0.8052±0.041  Wang2023 0.7711±0.064  Shu2020 0.8105±0.040  Yang2022 0.8126±0.038  S-AKNRS 0.8178±0.041  k-MHMG (k=1) 0.7960±0.046
+  Friedman chi2=20.03 p=0.0005; mean ranks k-MHMG 3.00, Wang2023 4.75, Shu2020 2.58, Yang2022 2.46, S-AKNRS 2.21; CD=1.76
+  vs Wang2023 : median +0.0303, mean +0.0340, W/L 12/0, Holm 0.0020
+  vs Shu2020  : median -0.0161, mean -0.0053, W/L 4/8, Holm 0.6025
+  vs Yang2022 : median -0.0136, mean -0.0074, W/L 4/8, Holm 0.6025
+  vs S-AKNRS  : median -0.0123, mean -0.0126, W/L 4/8, Holm 0.1567
+
+=== reduct size, eta=0.2 (mean per dataset)
+method         k-MHMG  Wang2023  Shu2020  Yang2022  S-AKNRS  k-MHMG (k=1)
+dataset                                                                  
+arrhythmia       29.1       6.5     19.4      19.7     31.9          26.1
+dermatology      15.9       7.4     14.3      14.9     20.5          15.9
+diabetes          3.8       2.9      7.9       8.0      8.0           3.9
+heart-statlog     5.9       2.7     12.1      11.4     11.9           7.3
+ionosphere        5.9       2.8     25.2      28.3     14.7           6.7
+med-wpbc          2.3       1.5      8.4      11.1      9.3           2.9
+musk             11.1       4.7     20.5      22.6     19.3          14.9
+parkinsons        3.4       2.1     16.1      14.8      7.7           3.1
+sonar             5.5       3.4     25.9      18.2      9.1           6.7
+urban            11.5       8.2     43.3      20.4     33.5           9.8
+wdbc              5.2       3.7     20.7      24.0     17.1           5.4
+wine              5.3       3.3     11.2       9.3      7.4           4.1
+  K2 median size ratio k-MHMG/Wang2023: 1.601 -> FAIL
+  K2 median size ratio k-MHMG/Shu2020: 0.370 -> ok
+  K2 median size ratio k-MHMG/Yang2022: 0.482 -> ok
+  K2 median size ratio k-MHMG/S-AKNRS: 0.486 -> ok
+  [report] eta=0 mean sizes: k-MHMG 9.2, Wang2023 5.2, Shu2020 13.7, Yang2022 12.0, S-AKNRS 10.3
+  K3 eta=0.0: k-hat 0.8371 vs k=1 0.8423, W/L 4/8, p 0.2661
+  K3 eta=0.2: k-hat 0.7419 vs k=1 0.7239, W/L 10/2, p 0.0122
+  k-hat counts: {(0.0, 3): 61, (0.0, 5): 119, (0.2, 3): 4, (0.2, 5): 176}
+
+[report] selection time (s):
+                         mean     std
+method       noise_eta               
+S-AKNRS      0.0        0.044   0.080
+             0.2        0.161   0.336
+Shu2020      0.0        7.466  15.051
+             0.2        9.460  21.571
+Wang2023     0.0        4.506   7.208
+             0.2        3.891   6.385
+Yang2022     0.0        5.854  14.740
+             0.2        7.307  16.477
+k-MHMG       0.0        3.568   6.852
+             0.2        3.306   6.650
+k-MHMG (k=1) 0.0        3.388   6.221
+             0.2        2.498   4.792

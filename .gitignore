@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+experiments/*_parts/
+experiments/review_out/
+paper/generated/
+paper/figures/
